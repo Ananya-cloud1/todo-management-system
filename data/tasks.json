@@ -1,0 +1,34 @@
+[
+  {
+    "id": "49807c76-1ac4-400b-bb8a-ca463ebeafa7",
+    "title": "Website Development",
+    "description": "Create a responsive website using HTML5 and CSS3",
+    "teamMembers": "4",
+    "assignmentDate": "2026-10-12",
+    "completionDate": "2027-01-14"
+  },
+  {
+    "id": "171b264e-695c-4ead-a541-d3e52ab8a13b",
+    "title": "E-Commerce Website Development",
+    "description": "Develop a responsive e-commerce website using HTML, CSS and JavaScript",
+    "teamMembers": "4",
+    "assignmentDate": "2025-03-02",
+    "completionDate": "2025-10-12"
+  },
+  {
+    "id": "e30cd222-54eb-4625-908a-03b99cc7deeb",
+    "title": "Student Management System",
+    "description": "Create a student management system with student registration and record management.",
+    "teamMembers": "4",
+    "assignmentDate": "2026-11-12",
+    "completionDate": "2026-12-12"
+  },
+  {
+    "id": "3e54e346-c880-4763-b51a-82ccda427834",
+    "title": "Portfolio Website",
+    "description": "Design and develop a personal portfolio website",
+    "teamMembers": "2",
+    "assignmentDate": "2026-12-12",
+    "completionDate": "2026-12-30"
+  }
+]

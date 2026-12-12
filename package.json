@@ -1,0 +1,29 @@
+{
+  "name": "todo-management",
+  "version": "1.0.0",
+  "description": "A simple To-Do Management Application using Node.js, Express.js, EJS and JSON file system.",
+  "keywords": [
+    "todo",
+    "task-management",
+    "nodejs",
+    "express",
+    "ejs",
+    "mvc",
+    "crud"
+  ],
+  "license": "ISC",
+  "author": "AM",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "test",
+    "start": "nodemon server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0"
+  }
+}

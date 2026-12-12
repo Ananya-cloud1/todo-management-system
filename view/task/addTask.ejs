@@ -1,0 +1,35 @@
+<%- include('../layout/header') %>
+    <%- include('../layout/navbar') %>
+
+        <div class="container py-5">
+            <div class="form-container">
+                <h2 class="text-center mb-4">Add New Task</h2>
+
+                <form action="/add-task" method="POST">
+                    <div class="mb-3">
+                        <label for="tasktitle" class="form-label">Task Title</label>
+                        <input type="text" name="title" class="form-control" placeholder="Enter task title" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="description" class="form-label">Description</label>
+                        <textarea name="description" class="form-control" rows="4"
+                            placeholder="Enter task description" required></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label for="notm" class="form-label">Number of Team Members</label>
+                        <input type="number" name="teamMembers" class="form-control" min="1"
+                            placeholder="Enter team members" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="assignmentdate" class="form-label">Assignment Date</label>
+                        <input type="date" name="assignmentDate" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">
+                        <i class="fa-solid fa-plus"></i>
+                        Add Task
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <%- include('../layout/footer') %>

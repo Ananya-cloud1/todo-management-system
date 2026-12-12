@@ -1,0 +1,82 @@
+<%- include('../layout/header') %>
+    <%- include('../layout/navbar') %>
+
+
+        <div class="container py-5">
+            <div class="d-flex justify-content-between align-items-center flex-wrap mb-4">
+                <h2>All Tasks</h2>
+                <a href="/add-task" class="btn btn-primary">
+                    <i class="fa-solid fa-plus"></i>
+                    Add New Task
+                </a>
+            </div>
+
+            <% if (data && data.length> 0) {%>
+                <div class="table-responsive">
+                    <table class="table table-bordered table-hover align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>SL No.</th>
+                                <th>Task Title</th>
+                                <th>Description</th>
+                                <th>Team Members</th>
+                                <th>Assignment Date</th>
+                                <th>Completion Date</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <% data.forEach((task, index)=> {%>
+                                <tr>
+                                    <td>
+                                        <%= index + 1 %>
+                                    </td>
+                                    <td>
+                                        <%= task.title %>
+                                    </td>
+                                    <td>
+                                        <%= task.description %>
+                                    </td>
+                                    <td>
+                                        <%= task.teamMembers %>
+                                    </td>
+                                    <td>
+                                        <%= task.assignmentDate %>
+                                    </td>
+                                    <td>
+                                        <%= task.completionDate || 'Pending' %>
+                                    </td>
+
+                                    <td>
+                                        <div class="d-flex flex-wrap">
+                                            <a href="/edit-task/<%= task.id %>"
+                                                class="btn btn-warning btn-sm me-2 mb-1">
+                                                <i class="fa-solid fa-pen"></i>
+                                                Edit
+                                            </a>
+
+                                            <form action="/delete-task/<%= task.id %>" method="POST">
+
+                                                <button type="submit" class="btn btn-danger btn-sm mb-1">
+                                                    <i class="fa-solid fa-trash"></i>
+                                                    Delete
+                                                </button>
+
+                                            </form>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <%})%>
+                        </tbody>
+                    </table>
+                </div>
+                <%}else{%>
+                    <div class="alert alert-info text-center">
+                        No tasks available.Please add a new task.
+                    </div>
+                    <%}%>
+
+        </div>
+
+        <%- include('../layout/footer') %>
