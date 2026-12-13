@@ -131,7 +131,7 @@ class Task {
                     if (err) {
                         return callback(err);
                     }
-                    console.log("ATask Deleted Successfully!");
+                    console.log("Task Deleted Successfully!");
                     console.log(updatedArray);
                     callback(null);
                 }
